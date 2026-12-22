@@ -1,6 +1,6 @@
 {
   "defaultProvider": "anthropic",
-  "defaultModel": "openai-codex/gpt-6.3-astra",
+  "defaultModel": "claude-opus-5-6",
   "defaultThinkingLevel": "high",
   "httpIdleTimeoutMs": 30000,
   "defaultTools": ["+codemode"],
@@ -8,8 +8,8 @@
     "enabled": true
   },
   "enabledModels": [
-    "anthropic/claude-opus-5-5",
-    "anthropic/claude-sonnet-5-5",
+    "anthropic/claude-opus-5-6",
+    "anthropic/claude-sonnet-5-6",
     "openai-codex/gpt-6.2-sol",
     "openai-codex/gpt-6.3-astra"
   ],
